@@ -1,0 +1,57 @@
+*{
+  margin: 0px;
+}
+
+.main{
+  background: orange;
+}
+
+
+.main input{
+  width: 250px;
+  padding: 7px;
+  border-radius: 5px;
+  border:1px solid black;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main button{
+  width:40px;
+  padding:10px;
+  border-radius: 5px;
+  border: 1px solid black;
+}
+.x-ray{
+  background: whitesmoke;
+}
+
+.name-x{
+width: 200px;
+padding: 10px;
+text-align: left;
+border-radius: 35px;
+background: tomato;
+border:none;
+margin-bottom: 10px;
+}
+.name-y{
+width: 200px;
+padding: 8px;
+text-align: left;
+border-radius: 35px;
+border:none;
+border: 2px solid tomato;
+margin-bottom: 10px;
+
+}
+.y-ray{
+  margin-top: 10px;
+  background:rgb(244, 237, 225);
+}
+.y-ray button{
+  width: 110px;
+  padding:5px;
+  display:flex;
+  border-radius: 5px;
+  border: 1px solid orange;
+}
